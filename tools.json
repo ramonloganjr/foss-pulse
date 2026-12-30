@@ -1,0 +1,50 @@
+{
+  "Writing and office": [
+    { "name": "Joplin", "repo": "laurent22/joplin" },
+    { "name": "Logseq", "repo": "logseq/logseq" },
+    { "name": "ONLYOFFICE Desktop", "repo": "ONLYOFFICE/DesktopEditors" },
+    { "name": "draw.io Desktop", "repo": "jgraph/drawio-desktop" },
+    { "name": "Stirling PDF", "repo": "Stirling-Tools/Stirling-PDF" },
+    { "name": "SumatraPDF", "repo": "sumatrapdfreader/sumatrapdf" },
+    { "name": "AppFlowy", "repo": "AppFlowy-IO/AppFlowy" },
+    { "name": "AFFiNE", "repo": "toeverything/AFFiNE" }
+  ],
+  "Design and media": [
+    { "name": "OBS Studio", "repo": "obsproject/obs-studio" },
+    { "name": "Shotcut", "repo": "mltframework/shotcut" },
+    { "name": "OpenShot", "repo": "OpenShot/openshot-qt" },
+    { "name": "Audacity", "repo": "audacity/audacity" },
+    { "name": "Upscayl", "repo": "upscayl/upscayl" },
+    { "name": "Penpot", "repo": "penpot/penpot" },
+    { "name": "MuseScore", "repo": "musescore/MuseScore" },
+    { "name": "HandBrake", "repo": "HandBrake/HandBrake" }
+  ],
+  "Coding": [
+    { "name": "Godot", "repo": "godotengine/godot" },
+    { "name": "Neovim", "repo": "neovim/neovim" },
+    { "name": "VSCodium", "repo": "VSCodium/vscodium" },
+    { "name": "Zed", "repo": "zed-industries/zed" },
+    { "name": "JupyterLab Desktop", "repo": "jupyterlab/jupyterlab-desktop" },
+    { "name": "Arduino IDE", "repo": "arduino/arduino-ide" },
+    { "name": "Bruno", "repo": "usebruno/bruno" },
+    { "name": "Thonny", "repo": "thonny/thonny" },
+    { "name": "Ollama", "repo": "ollama/ollama" }
+  ],
+  "Learning and science": [
+    { "name": "Anki", "repo": "ankitects/anki" },
+    { "name": "Kolibri", "repo": "learningequality/kolibri" },
+    { "name": "Kiwix Desktop", "repo": "kiwix/kiwix-desktop" },
+    { "name": "KOReader", "repo": "koreader/koreader" },
+    { "name": "Stellarium", "repo": "Stellarium/stellarium" },
+    { "name": "QGIS", "repo": "qgis/QGIS" },
+    { "name": "FreeCAD", "repo": "FreeCAD/FreeCAD" }
+  ],
+  "Privacy and sharing": [
+    { "name": "KeePassXC", "repo": "keepassxreboot/keepassxc" },
+    { "name": "Bitwarden", "repo": "bitwarden/clients" },
+    { "name": "LocalSend", "repo": "localsend/localsend" },
+    { "name": "Signal Desktop", "repo": "signalapp/Signal-Desktop" },
+    { "name": "Syncthing", "repo": "syncthing/syncthing" },
+    { "name": "RustDesk", "repo": "rustdesk/rustdesk" }
+  ]
+}
