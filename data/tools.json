@@ -1,0 +1,344 @@
+[
+  {
+    "name": "Joplin",
+    "repo": "laurent22/joplin",
+    "category": "Writing and office",
+    "version": "v3.7.27",
+    "released": "2026-12-20",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "Logseq",
+    "repo": "logseq/logseq",
+    "category": "Writing and office",
+    "version": "2.0.4",
+    "released": "2026-12-04",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "ONLYOFFICE Desktop",
+    "repo": "ONLYOFFICE/DesktopEditors",
+    "category": "Writing and office",
+    "version": "v10.0.0",
+    "released": "2026-10-13",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "draw.io Desktop",
+    "repo": "jgraph/drawio-desktop",
+    "category": "Writing and office",
+    "version": "v33.0.9",
+    "released": "2026-12-24",
+    "license": "GPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "Stirling PDF",
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "category": "Writing and office",
+    "version": "v3.6.3",
+    "released": "2026-12-24",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "SumatraPDF",
+    "repo": "sumatrapdfreader/sumatrapdf",
+    "category": "Writing and office",
+    "version": "3.6.1rel",
+    "released": "2026-04-06",
+    "license": "GPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "AppFlowy",
+    "repo": "AppFlowy-IO/AppFlowy",
+    "category": "Writing and office",
+    "version": "0.16.0",
+    "released": "2026-12-23",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "AFFiNE",
+    "repo": "toeverything/AFFiNE",
+    "category": "Writing and office",
+    "version": "v0.27.5",
+    "released": "2026-12-26",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "OBS Studio",
+    "repo": "obsproject/obs-studio",
+    "category": "Design and media",
+    "version": "33.1.0",
+    "released": "2026-12-29",
+    "license": "GPL-2.0",
+    "archived": false
+  },
+  {
+    "name": "Shotcut",
+    "repo": "mltframework/shotcut",
+    "category": "Design and media",
+    "version": "v26.11.15",
+    "released": "2026-11-16",
+    "license": "GPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "OpenShot",
+    "repo": "OpenShot/openshot-qt",
+    "category": "Design and media",
+    "version": "v4.3.0",
+    "released": "2026-12-07",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "Audacity",
+    "repo": "audacity/audacity",
+    "category": "Design and media",
+    "version": "Audacity-4.0.2",
+    "released": "2026-11-02",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "Upscayl",
+    "repo": "upscayl/upscayl",
+    "category": "Design and media",
+    "version": "v2.15.0",
+    "released": "2024-12-25",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "Penpot",
+    "repo": "penpot/penpot",
+    "category": "Design and media",
+    "version": "2.19.6",
+    "released": "2026-12-29",
+    "license": "MPL-2.0",
+    "archived": false
+  },
+  {
+    "name": "MuseScore",
+    "repo": "musescore/MuseScore",
+    "category": "Design and media",
+    "version": "v4.7.8",
+    "released": "2026-12-03",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "HandBrake",
+    "repo": "HandBrake/HandBrake",
+    "category": "Design and media",
+    "version": "1.12.0",
+    "released": "2026-12-20",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "Godot",
+    "repo": "godotengine/godot",
+    "category": "Coding",
+    "version": "4.8-stable",
+    "released": "2026-12-10",
+    "license": "MIT",
+    "archived": false
+  },
+  {
+    "name": "Neovim",
+    "repo": "neovim/neovim",
+    "category": "Coding",
+    "version": "v0.13.0",
+    "released": "2026-12-09",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "VSCodium",
+    "repo": "VSCodium/vscodium",
+    "category": "Coding",
+    "version": "1.143.17232",
+    "released": "2026-10-28",
+    "license": "MIT",
+    "archived": false
+  },
+  {
+    "name": "Zed",
+    "repo": "zed-industries/zed",
+    "category": "Coding",
+    "version": "v1.33.0",
+    "released": "2026-12-16",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "JupyterLab Desktop",
+    "repo": "jupyterlab/jupyterlab-desktop",
+    "category": "Coding",
+    "version": "v4.6.3-1",
+    "released": "2026-08-26",
+    "license": "BSD-3-Clause",
+    "archived": false
+  },
+  {
+    "name": "Arduino IDE",
+    "repo": "arduino/arduino-ide",
+    "category": "Coding",
+    "version": "2.3.11",
+    "released": "2026-11-12",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "Bruno",
+    "repo": "usebruno/bruno",
+    "category": "Coding",
+    "version": "v4.4.0",
+    "released": "2026-11-24",
+    "license": "MIT",
+    "archived": false
+  },
+  {
+    "name": "Thonny",
+    "repo": "thonny/thonny",
+    "category": "Coding",
+    "version": "v5.0.1",
+    "released": "2026-10-28",
+    "license": "MIT",
+    "archived": false
+  },
+  {
+    "name": "Ollama",
+    "repo": "ollama/ollama",
+    "category": "Coding",
+    "version": "v0.40.26",
+    "released": "2026-12-24",
+    "license": "MIT",
+    "archived": false
+  },
+  {
+    "name": "Anki",
+    "repo": "ankitects/anki",
+    "category": "Learning and science",
+    "version": "26.11",
+    "released": "2026-12-09",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "Kolibri",
+    "repo": "learningequality/kolibri",
+    "category": "Learning and science",
+    "version": "v0.19.5",
+    "released": "2026-07-13",
+    "license": "MIT",
+    "archived": false
+  },
+  {
+    "name": "Kiwix Desktop",
+    "repo": "kiwix/kiwix-desktop",
+    "category": "Learning and science",
+    "version": "2.6.0",
+    "released": "2026-12-26",
+    "license": "GPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "KOReader",
+    "repo": "koreader/koreader",
+    "category": "Learning and science",
+    "version": "v2026.07.1",
+    "released": "2026-08-01",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "Stellarium",
+    "repo": "Stellarium/stellarium",
+    "category": "Learning and science",
+    "version": "v26.4",
+    "released": "2026-12-28",
+    "license": "GPL-2.0",
+    "archived": false
+  },
+  {
+    "name": "QGIS",
+    "repo": "qgis/QGIS",
+    "category": "Learning and science",
+    "version": "final-3_44_17",
+    "released": "2026-12-18",
+    "license": "GPL-2.0",
+    "archived": false
+  },
+  {
+    "name": "FreeCAD",
+    "repo": "FreeCAD/FreeCAD",
+    "category": "Learning and science",
+    "version": "26.3",
+    "released": "2026-12-03",
+    "license": "LGPL-2.1",
+    "archived": false
+  },
+  {
+    "name": "KeePassXC",
+    "repo": "keepassxreboot/keepassxc",
+    "category": "Privacy and sharing",
+    "version": "2.8.0",
+    "released": "2026-10-21",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "Bitwarden",
+    "repo": "bitwarden/clients",
+    "category": "Privacy and sharing",
+    "version": "web-v2026.11.6",
+    "released": "2026-12-29",
+    "license": "NOASSERTION",
+    "archived": false
+  },
+  {
+    "name": "LocalSend",
+    "repo": "localsend/localsend",
+    "category": "Privacy and sharing",
+    "version": "v1.19.1",
+    "released": "2026-12-12",
+    "license": "Apache-2.0",
+    "archived": false
+  },
+  {
+    "name": "Signal Desktop",
+    "repo": "signalapp/Signal-Desktop",
+    "category": "Privacy and sharing",
+    "version": "v8.39.3",
+    "released": "2026-12-18",
+    "license": "AGPL-3.0",
+    "archived": false
+  },
+  {
+    "name": "Syncthing",
+    "repo": "syncthing/syncthing",
+    "category": "Privacy and sharing",
+    "version": "v2.2.0",
+    "released": "2026-12-08",
+    "license": "MPL-2.0",
+    "archived": false
+  },
+  {
+    "name": "RustDesk",
+    "repo": "rustdesk/rustdesk",
+    "category": "Privacy and sharing",
+    "version": "1.5.5",
+    "released": "2026-12-08",
+    "license": "AGPL-3.0",
+    "archived": false
+  }
+]
