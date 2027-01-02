@@ -20,7 +20,7 @@ Add its name and `owner/repo` to `tools.json` and push. The next run picks it up
 
 | Tool | Latest | Released | License |
 | --- | --- | --- | --- |
-| [Joplin](https://github.com/laurent22/joplin) | v3.7.27 | 2026-12-20 | NOASSERTION |
+| [Joplin](https://github.com/laurent22/joplin) | v3.7.28 | 2027-01-01 | NOASSERTION |
 | [Logseq](https://github.com/logseq/logseq) | 2.0.4 | 2026-12-04 | AGPL-3.0 |
 | [ONLYOFFICE Desktop](https://github.com/ONLYOFFICE/DesktopEditors) | v10.0.0 | 2026-10-13 | AGPL-3.0 |
 | [draw.io Desktop](https://github.com/jgraph/drawio-desktop) | v33.0.9 | 2026-12-24 | GPL-3.0 |
